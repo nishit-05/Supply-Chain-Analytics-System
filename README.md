@@ -40,7 +40,7 @@ This project is intentionally focused on **analytics and system design**, not UI
 
 The dataset is used **only as raw input**.
 
-All subsequent work — including:
+All subsequent work including:
 - database schema design,
 - data transformation logic,
 - query architecture,
@@ -153,7 +153,7 @@ To reproduce the project from scratch:
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**- see the [LICENSE](LICENSE) file for details.
 
 ---
 
