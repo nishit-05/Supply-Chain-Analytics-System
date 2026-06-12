@@ -1,5 +1,9 @@
 # Supply Chain Analytics System (MySQL)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Analytics-blue)
+
 ## Introduction
 
 This project is an end-to-end **Supply Chain Analytics System** built using **MySQL**, focused on transforming raw transactional data into **structured, decision-ready insights**.
@@ -103,24 +107,26 @@ These KPIs reflect metrics commonly used in real supply chain and operations ana
 
 ## Project Structure
 
+```
 Supply-Chain-Analytics-System/
 │
 ├── raw_data/
-│ ├── sales_test.csv
-│ └── canceled_test.csv
+│   ├── sales_test.csv
+│   └── canceled_test.csv
 │
 ├── schema/
-│ └── schema.sql
+│   └── schema.sql
 │
 ├── data_transformation/
-│ ├── import_raw_data.sql
-│ └── transform_data.sql
+│   ├── import_raw_data.sql
+│   └── transform_data.sql
 │
 ├── analytics_queries/
-│ ├── descriptive_queries.sql
-│ └── kpi_queries.sql
+│   ├── descriptive_queries.sql
+│   └── kpi_queries.sql
 │
 └── README.md
+```
 
 ---
 
@@ -145,11 +151,15 @@ To reproduce the project from scratch:
 
 ---
 
-## Author
+## License
 
-**Nishit Dongre**  
-LinkedIn:- https://www.linkedin.com/in/nishit-dongre-675031382/
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
+## Author
 
+**Nishit Dongre**  
+B.Tech in Electrical and Computer Engineering
+
+[LinkedIn](https://www.linkedin.com/in/nishitdongre/) • [Email](mailto:nishitdongre@gmail.com)
